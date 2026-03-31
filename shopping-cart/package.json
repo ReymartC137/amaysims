@@ -1,0 +1,13 @@
+{
+  "name": "amaysim-shopping-cart",
+  "version": "1.0.0",
+  "description": "Amaysim shopping cart exercise",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  }
+}
